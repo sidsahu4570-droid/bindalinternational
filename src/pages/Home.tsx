@@ -85,7 +85,7 @@ export const Home: React.FC = () => {
               initial={{ y: 30, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.1 }}
-              className="text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-extrabold text-white tracking-tighter leading-[0.9] uppercase"
+              className="text-4xl sm:text-5xl md:text-7xl lg:text-[6.5rem] xl:text-8xl font-extrabold text-white tracking-tighter leading-[0.9] uppercase"
             >
               Bindal<br />
               <span className="text-gradient-copper">International</span>
