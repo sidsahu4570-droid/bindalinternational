@@ -124,7 +124,7 @@ export const Home: React.FC = () => {
           </div>
 
           {/* Right Blueprint Map overlay */}
-          <div className="lg:col-span-4 hidden lg:block">
+          <div className="lg:col-span-4 hidden lg:block lg:translate-x-12">
             <HeroWarehouse />
           </div>
         </div>
